@@ -18,10 +18,10 @@ Corollary: **no phase is done until its tests pass.** Not "builds", not
 
 ## Phase 0 — Repo scaffold
 
-Blocked on: a `gerp93/Bracketeer` repo existing, and this session (or a
+Blocked on: a `kvgenius/Bracketeer` repo existing, and this session (or a
 future one) having it in scope via `add_repo`.
 
-Also needed in scope: `gerp93/Sweeper`, the reference implementation for
+Also needed in scope: `kvgenius/Sweeper`, the reference implementation for
 Electron window icon wiring, `electron-updater`, and `dbLocation.ts`.
 
 1. Electron + TypeScript + Vite skeleton, strict mode on.

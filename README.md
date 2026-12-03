@@ -79,7 +79,7 @@ the machine except the GitHub-release update check.
 
 ## Standards
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 for theming (VisualAssault, pinned to a released tag), release/CI
 (`auto-release.yml` + `cut-release.yml` calling `release-electron.yml`),
 self-update (`electron-updater`), licensing (AGPL-3.0), and SQLite database
