@@ -9,7 +9,7 @@ user-controlled conversion amounts.
 assumption is visible and editable; the user decides the conversion
 amounts, the tool shows the consequences.
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 for theming, release/CI, self-update, licensing, and SQLite database
 location — see that repo for the actual rules and this repo's entry in its
 `REPO_SCOPE.md`. In short: Electron GUI category, VisualAssault theming
